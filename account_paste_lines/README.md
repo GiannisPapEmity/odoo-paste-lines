@@ -4,7 +4,7 @@
 
 Add items to draft customer invoices and vendor bills.
 
-**Created by [Emity](https://emity.gr/)** · Odoo 19 · OPL-1
+**Created by [Emity](https://emity.gr/)** · Odoo 18 · OPL-1
 
 ## Installation
 

@@ -4,7 +4,7 @@
 
 Add products to a draft quotation from spreadsheet rows.
 
-**Created by [Emity](https://emity.gr/)** · Odoo 19 · LGPL-3
+**Created by [Emity](https://emity.gr/)** · Odoo 18 · LGPL-3
 
 ## Installation
 

@@ -87,6 +87,7 @@ class ImportStockLinesWizard(models.TransientModel):
     def _prepare_line_vals(self, picking, product, qty):
         return {
             "picking_id": picking.id,
+            "name": product.display_name,
             "product_id": product.id,
             "product_uom": product.uom_id.id,
             "product_uom_qty": qty,

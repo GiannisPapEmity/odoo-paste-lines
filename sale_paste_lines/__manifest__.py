@@ -1,6 +1,6 @@
 # Created by Emity
 {'name': 'Paste Sales Lines',
- 'version': '19.0.1.0.1',
+ 'version': '18.0.1.0.1',
  'summary': 'Add products to a draft quotation from spreadsheet rows.',
  'author': 'Emity',
  'website': 'https://emity.gr',
