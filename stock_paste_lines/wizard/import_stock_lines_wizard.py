@@ -87,6 +87,7 @@ class ImportStockLinesWizard(models.TransientModel):
     def _prepare_line_vals(self, picking, product, qty):
         return {
             "picking_id": picking.id,
+            "name": product.display_name,
             "product_id": product.id,
             "product_uom": product.uom_id.id,
             "product_uom_qty": qty,
@@ -104,7 +105,9 @@ class ImportStockLinesWizard(models.TransientModel):
         if not picking:
             raise UserError(_("No picking in context."))
 
-        picking.check_access('write')
+        picking.check_access_rights('write')
+
+        picking.check_access_rule('write')
         if picking.state in ('cancel', 'done'):
             raise UserError(_('This document cannot accept pasted lines.'))
         self = self.with_company(picking.company_id)

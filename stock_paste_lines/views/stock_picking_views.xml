@@ -10,7 +10,7 @@
                 type="object"
                 class="oe_highlight"
                 string="Paste Lines"
-                invisible="state in ['cancel', 'done']"/>
+                attrs="{'invisible': [('state','in',['cancel','done'])]}"/>
       </xpath>
     </field>
   </record>

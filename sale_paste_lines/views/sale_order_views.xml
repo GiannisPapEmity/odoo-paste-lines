@@ -10,7 +10,7 @@
                 type="object"
                 class="oe_highlight"
                 string="Paste Lines"
-                invisible="state != 'draft'"/>
+                attrs="{'invisible': [('state','!=','draft')]}"/>
       </xpath>
     </field>
   </record>

@@ -9,7 +9,7 @@
  'author': 'Emity',
  'website': 'https://emity.gr',
  'category': 'Accounting',
- 'version': '19.0.1.0.1',
+ 'version': '16.0.1.0.1',
  'depends': ['account'],
  'data': ['security/ir.model.access.csv',
           'wizard/import_account_lines_wizard_views.xml',

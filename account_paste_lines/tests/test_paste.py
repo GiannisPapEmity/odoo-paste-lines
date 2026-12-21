@@ -1,8 +1,9 @@
-from odoo.tests import TransactionCase, tagged
+from odoo.tests import tagged
+from odoo.addons.account.tests.common import AccountTestInvoicingCommon
 
 
 @tagged('post_install', '-at_install')
-class TestPaste(TransactionCase):
+class TestPaste(AccountTestInvoicingCommon):
     def test_paste(self):
         partner = self.env['res.partner'].create({'name': 'Sample shop'})
         product = self.env['product.product'].create({

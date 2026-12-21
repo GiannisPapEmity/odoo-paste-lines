@@ -10,7 +10,7 @@
                 type="object"
                 class="oe_highlight"
                 string="Paste Lines"
-                invisible="state not in ['draft', 'sent']"/>
+                attrs="{'invisible': [('state','not in',['draft','sent'])]}"/>
       </xpath>
     </field>
   </record>
