@@ -1,0 +1,17 @@
+# Created by Emity
+{'name': 'Paste Sales Lines',
+ 'version': '19.0.1.0.1',
+ 'summary': 'Add products to a draft quotation from spreadsheet rows.',
+ 'author': 'Emity',
+ 'website': 'https://emity.gr',
+ 'category': 'Sales',
+ 'license': 'LGPL-3',
+ 'depends': ['sale'],
+ 'data': ['security/ir.model.access.csv',
+          'views/sale_order_views.xml',
+          'wizard/import_sale_lines_wizard_views.xml'],
+ 'installable': True,
+ 'application': False,
+ 'maintainer': 'Emity',
+ 'support': 'info@emity.gr',
+ 'images': ['static/description/banner.png']}
