@@ -4,7 +4,7 @@
 
 Add supplier order lines to draft or sent requests for quotation.
 
-**Created by [Emity](https://emity.gr/)** · Odoo 19 · OPL-1
+**Created by [Emity](https://emity.gr/)** · Odoo 17 · OPL-1
 
 ## Installation
 

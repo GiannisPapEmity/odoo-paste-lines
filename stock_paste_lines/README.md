@@ -4,7 +4,7 @@
 
 Add product demand to an open inventory transfer.
 
-**Created by [Emity](https://emity.gr/)** · Odoo 19 · OPL-1
+**Created by [Emity](https://emity.gr/)** · Odoo 17 · OPL-1
 
 ## Installation
 

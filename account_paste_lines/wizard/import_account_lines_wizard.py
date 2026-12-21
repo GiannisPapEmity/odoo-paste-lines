@@ -123,7 +123,9 @@ class ImportAccountLinesWizard(models.TransientModel):
         if not move:
             raise UserError(_("No move in context."))
 
-        move.check_access('write')
+        move.check_access_rights('write')
+
+        move.check_access_rule('write')
         if move.state != 'draft' or not move.is_invoice(include_receipts=True):
             raise UserError(_('This document cannot accept pasted lines.'))
         self = self.with_company(move.company_id)

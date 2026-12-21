@@ -90,7 +90,7 @@ class ImportPurchaseLinesWizard(models.TransientModel):
         if product.description_purchase:
             name += '\n' + product.description_purchase
             
-        # Taxes: mirror core purchase.order.line._compute_tax_id — tax_ids is
+        # Taxes: mirror core purchase.order.line._compute_tax_id — taxes_id is
         # onchange-driven on purchase.order.line, so a programmatic create must
         # fill it. _filter_taxes_by_company walks the company hierarchy
         # (branches), unlike a strict company_id == order.company_id filter.
@@ -102,10 +102,10 @@ class ImportPurchaseLinesWizard(models.TransientModel):
             "order_id": order.id,
             "product_id": product.id,
             "name": name,
-            "product_uom_id": product.uom_id.id,
+            "product_uom": product.uom_id.id,
             "product_qty": qty,
             "price_unit": product.standard_price, # Simplified, ideally should use supplierinfo
-            "tax_ids": [(6, 0, taxes.ids)],
+            "taxes_id": [(6, 0, taxes.ids)],
             "date_planned": fields.Date.today(), # Required field usually
         }
 
@@ -118,7 +118,9 @@ class ImportPurchaseLinesWizard(models.TransientModel):
         if not order:
             raise UserError(_("No order in context."))
 
-        order.check_access('write')
+        order.check_access_rights('write')
+
+        order.check_access_rule('write')
         if order.state not in ('draft', 'sent'):
             raise UserError(_('This document cannot accept pasted lines.'))
         self = self.with_company(order.company_id)

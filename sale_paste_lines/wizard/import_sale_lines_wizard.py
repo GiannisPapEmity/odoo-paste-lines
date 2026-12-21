@@ -124,7 +124,7 @@ class ImportSaleLinesWizard(models.TransientModel):
             "order_id": order.id,
             "product_id": product.id,
             "name": name,
-            "product_uom_id": product.uom_id.id,
+            "product_uom": product.uom_id.id,
             "product_uom_qty": qty,
             "price_unit": price_unit,
         }
@@ -138,7 +138,9 @@ class ImportSaleLinesWizard(models.TransientModel):
         if not order:
             raise UserError(_("No order in context."))
 
-        order.check_access('write')
+        order.check_access_rights('write')
+
+        order.check_access_rule('write')
         if order.state != 'draft':
             raise UserError(_('This document cannot accept pasted lines.'))
         self = self.with_company(order.company_id)
