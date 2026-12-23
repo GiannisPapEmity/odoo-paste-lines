@@ -9,7 +9,7 @@
  'author': 'Emity',
  'website': 'https://emity.gr',
  'category': 'Inventory',
- 'version': '18.0.1.0.1',
+ 'version': '18.0.1.0.2',
  'depends': ['stock'],
  'data': ['security/ir.model.access.csv',
           'wizard/import_stock_lines_wizard_views.xml',
