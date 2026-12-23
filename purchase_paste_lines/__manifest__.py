@@ -9,7 +9,7 @@
  'author': 'Emity',
  'website': 'https://emity.gr',
  'category': 'Purchase',
- 'version': '16.0.1.0.2',
+ 'version': '16.0.1.0.3',
  'depends': ['purchase'],
  'data': ['security/ir.model.access.csv',
           'wizard/import_purchase_lines_wizard_views.xml',
